@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Uploads
+uploads/
+
+# Models
+models/
+*.pth
+*.h5
+*.pt
+
+# Node modules (если будет фронтенд на Node.js)
+node_modules/
